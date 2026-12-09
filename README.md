@@ -584,6 +584,7 @@ On-theme for this list: roles concentrated in AI/ML, research, and applied AI.
 - **[Underdog.io](https://underdog.io)** - One confidential application, curated intros to early-stage through Series B teams.
 - **[Layoffs.fyi](https://layoffs.fyi)** - Not a board, but its hiring lists and data reveal who is growing.
 - **[ClanX](https://jobs.clanx.ai/)** - Curated jobs for global talent network.
+- **[Tivrin](https://tivrin.com/jobs)** - Direct employer career-portal index across 34,000+ employers (500,000+ open roles across 28 global markets) with 1-click autofill, stated-pay benchmarks, and open-source [559+ Direct Career Portals](https://github.com/Tivrin/awesome-direct-career-portals).
 
 
 ### High-Signal Developer & Leadership Sources
