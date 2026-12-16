@@ -568,6 +568,7 @@ On-theme for this list: roles concentrated in AI/ML, research, and applied AI.
 
 - **[aijobs.com](https://www.aijobs.com)** - AI-only marketplace (ML, AI eng, research, CV, NLP); comp shown on many roles.
 - **[AIJobs.ai](https://aijobs.ai)** - Large AI/ML/data-science board spanning startups and incumbents.
+- **[AI Jobs Expert](https://aijobsexpert.com/rankings)** - Remote AI training and evaluation roles (2,350 roles across 9 platforms) with published pay data; free resume matcher (Sam AI).
 - **[ai-jobs.net](https://ai-jobs.net)** - High-volume AI/ML/data board with salary data and remote filters.
 - **[Cerebral Valley](https://cerebralvalley.ai)** - AI builder community; hiring surfaces via the newsletter and events (strong SF/NYC).
 - **[80,000 Hours Job Board](https://80000hours.org/job-board)** - High-impact and AI-safety roles at labs and orgs.
