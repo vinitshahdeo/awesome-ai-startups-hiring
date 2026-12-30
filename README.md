@@ -603,6 +603,7 @@ Where senior, staff, and lead roles surface without a recruiter layer.
 - **[Remotive](https://remotive.com)** - Curated remote roles with an active community.
 - **[Himalayas](https://himalayas.app)** - Remote roles with rich company profiles and timezone filters.
 - **[Fetchwage](https://fetchwage.acoco.ai/?ref=awesome-ai-vinit-0918)** - Daily source-linked alerts for AI training, evaluation, and red-team gigs matched to skills, rate, and availability.
+- **[FreshRemoteRoles](https://freshremoteroles.com/remote-engineering-jobs)** - Engineering jobs checked for fully remote work, directly from company career pages.
 
 ### India-Specific
 
